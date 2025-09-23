@@ -54,9 +54,9 @@ export default function Footer() {
         >
           <h3 className="text-lg font-semibold mb-3 font-sans">Contact Us</h3>
           <ul className="space-y-2 text-sm font-sans">
-            <li className="flex items-center gap-2"><Phone size={16} /> +91 9625262039</li>
-            <li className="flex items-center gap-2"><Mail size={16} /> info@swadishh.com</li>
-            <li className="flex items-center gap-2"><MapPin size={16} /> Delhi NCR, India</li>
+            <li className="flex items-center gap-2"><Phone size={16} /> +91 93118 77312</li>
+            <li className="flex items-center gap-2"><Mail size={16} /> support@swadishh.com</li>
+            <li className="flex items-center gap-2"><MapPin size={16} /> DLF Building Cyber City Phase-5 Gurugram Haryana 122016</li>
           </ul>
         </motion.div>
 

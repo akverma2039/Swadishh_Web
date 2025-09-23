@@ -26,7 +26,7 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <meta name="fast2sms" content="mvg6rD3jdvcpjhHTmd42MUrtzv6rrRpA" />
-        <link rel="icon" type="image/x-icon" href="https://res.cloudinary.com/dms5iulca/image/upload/v1750419782/SwaDishh_Logo_rdywst.png" />
+        <link rel="icon" type="image" href="https://res.cloudinary.com/dms5iulca/image/upload/v1750419782/SwaDishh_Logo_rdywst.png" />
         
       </head>
       <body
@@ -34,6 +34,7 @@ export default function RootLayout({ children }) {
       >
         {children}
       </body>
+      
     </html>
   );
 }

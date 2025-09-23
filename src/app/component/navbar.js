@@ -4,7 +4,7 @@ import Link from "next/link";
 import { poppins } from "../layout"; // Importing the Poppins font variable
 
 export default function Navbar({
-  phone = "+91 9625262039",
+  phone = "+91 93118 77312",
   logoUrl = "https://res.cloudinary.com/dms5iulca/image/upload/v1750419782/SwaDishh_Logo3_hraqfl.png",
   buttonText = "Get the App",
   buttonLink = "#",
