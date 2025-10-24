@@ -1,7 +1,13 @@
-// components/Navbar.js
+// src/app/component/Navbar.js
 import Image from "next/image";
 import Link from "next/link";
-import { poppins } from "../layout"; // Importing the Poppins font variable
+import { Poppins } from "next/font/google";
+
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["400","500","600","700"],
+  variable: "--font-poppins",
+});
 
 export default function Navbar({
   phone = "+91 93118 77312",
@@ -10,15 +16,12 @@ export default function Navbar({
   buttonLink = "https://www.moms.swadishh.com/",
   bgColor = "bg-orange-500",
   textColor = "text-white",
-  
 }) {
   return (
-    <nav className={`${bgColor} sticky top-0 w-full z-50 shadow-md`}>
+    <nav className={`${bgColor} sticky top-0 w-full z-50 shadow-md ${poppins.className}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          
           <div className="flex items-center">
-
             <a
               href={`tel:${phone.replace(/\s+/g, "")}`}
               className={`hidden sm:flex items-center space-x-2 ${textColor} hover:opacity-80 transition font-sans`}
@@ -40,7 +43,7 @@ export default function Navbar({
               <span className="font-medium text-sm sm:text-base">{phone}</span>
             </a>
 
-            {/* Logo - shown only on mobile */}
+            {/* Logo - mobile */}
             <div className="sm:hidden">
               <Link href="/">
                 <Image
@@ -55,7 +58,7 @@ export default function Navbar({
             </div>
           </div>
 
-          {/* Center Section - Logo (hidden on mobile) */}
+          {/* Logo - desktop */}
           <div className="hidden sm:flex justify-center">
             <Link href="/">
               <Image
@@ -69,7 +72,7 @@ export default function Navbar({
             </Link>
           </div>
 
-          {/* Right Section - Get the App Button */}
+          {/* Right Section - Button */}
           <div>
             <Link
               href={buttonLink}
