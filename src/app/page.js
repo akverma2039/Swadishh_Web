@@ -1,4 +1,4 @@
-import WebBanner from "./component/webbanner";
+import WebBanner from "./component/WebBanner";
 import MenuCardGallery from "./component/MenuCardGallery";
 import SwadishhFeatures from "./component/SwadishhFeatures";
 import HealthHygieneSection from "./component/HealthHygieneSection";
