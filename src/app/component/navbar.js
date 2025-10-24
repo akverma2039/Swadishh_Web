@@ -6,8 +6,8 @@ import { poppins } from "../layout"; // Importing the Poppins font variable
 export default function Navbar({
   phone = "+91 93118 77312",
   logoUrl = "https://res.cloudinary.com/dms5iulca/image/upload/v1750419782/SwaDishh_Logo3_hraqfl.png",
-  buttonText = "Get the App",
-  buttonLink = "#",
+  buttonText = "Join us",
+  buttonLink = "https://www.moms.swadishh.com/",
   bgColor = "bg-orange-500",
   textColor = "text-white",
   
