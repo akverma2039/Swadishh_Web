@@ -1,5 +1,7 @@
 import { Geist, Geist_Mono, Poppins } from "next/font/google";
 import "./globals.css";
+import Navbar from "./component/Navbar";
+import Footer from "./component/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -26,15 +28,20 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <head>
         <meta name="fast2sms" content="mvg6rD3jdvcpjhHTmd42MUrtzv6rrRpA" />
-        <link rel="icon" type="image" href="https://res.cloudinary.com/dms5iulca/image/upload/v1750419782/SwaDishh_Logo_rdywst.png" />
-        
+        <link
+          rel="icon"
+          type="image/png"
+          href="https://res.cloudinary.com/dms5iulca/image/upload/v1750419782/SwaDishh_Logo_rdywst.png"
+        />
       </head>
+
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${poppins.className} antialiased`}
       >
-        {children}
+        <Navbar />
+        <main className="min-h-screen">{children}</main>
+        <Footer />
       </body>
-      
     </html>
   );
 }

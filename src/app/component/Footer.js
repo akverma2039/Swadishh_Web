@@ -38,10 +38,31 @@ export default function Footer() {
         >
           <h3 className="text-lg font-semibold mb-3 font-sans">Quick Links</h3>
           <ul className="space-y-2 text-sm font-sans">
-            <li><Link href="/" className="hover:underline">Home</Link></li>
-            <li><Link href="#" className="hover:underline">Menu</Link></li>
-            <li><Link href="#" className="hover:underline">About Us</Link></li>
-            <li><Link href="#" className="hover:underline">Contact</Link></li>
+            <li>
+              <Link href="/terms" className="hover:underline">
+                Terms & Conditions
+              </Link>
+            </li>
+            <li>
+              <Link href="/refund-policy" className="hover:underline">
+                Refund Policy
+              </Link>
+            </li>
+            <li>
+              <Link href="/privacy-policy" className="hover:underline">
+                Privacy Policy
+              </Link>
+            </li>
+            <li>
+              <Link href="/shipping-policy" className="hover:underline">
+                Shipping Policy
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact" className="hover:underline">
+                Contact
+              </Link>
+            </li>
           </ul>
         </motion.div>
 
@@ -56,7 +77,7 @@ export default function Footer() {
           <ul className="space-y-2 text-sm font-sans">
             <li className="flex items-center gap-2"><Phone size={16} /> +91 93118 77312</li>
             <li className="flex items-center gap-2"><Mail size={16} /> support@swadishh.com</li>
-            <li className="flex items-center gap-2"><MapPin size={16} /> DLF Building Cyber City Phase-5 Gurugram Haryana 122016</li>
+            <li className="flex items-center gap-2"><MapPin size={16} /> DLF Building, Cyber City Phase-5, Gurugram, Haryana 122016</li>
           </ul>
         </motion.div>
 
@@ -69,9 +90,15 @@ export default function Footer() {
         >
           <h3 className="text-lg font-semibold mb-3 font-sans">Follow Us</h3>
           <div className="flex gap-4">
-            <motion.a whileHover={{ scale: 1.2 }} href="https://www.facebook.com/swadishhfoods"><FaFacebook /></motion.a>
-            <motion.a whileHover={{ scale: 1.2 }} href="https://www.instagram.com/swadishhfoods/"><FaInstagram /></motion.a>
-            <motion.a whileHover={{ scale: 1.2 }} href="https://www.linkedin.com/company/swadishh"><FaLinkedin /></motion.a>
+            <motion.a whileHover={{ scale: 1.2 }} href="https://www.facebook.com/swadishhfoods">
+              <FaFacebook />
+            </motion.a>
+            <motion.a whileHover={{ scale: 1.2 }} href="https://www.instagram.com/swadishhfoods/">
+              <FaInstagram />
+            </motion.a>
+            <motion.a whileHover={{ scale: 1.2 }} href="https://www.linkedin.com/company/swadishh">
+              <FaLinkedin />
+            </motion.a>
           </div>
         </motion.div>
       </div>
