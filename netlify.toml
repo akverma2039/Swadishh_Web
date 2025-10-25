@@ -1,10 +1,15 @@
 [build]
   command = "npm run build"
-  publish = ".next"
+  publish = "out"
 
 [build.environment]
   NODE_VERSION = "20"
-  NEXT_PRIVATE_TARGET = "server"
 
-[[plugins]]
-  package = "@netlify/plugin-nextjs"
+# No need for NEXT_PRIVATE_TARGET or the Next.js plugin 
+# since we’re doing static export
+
+# Optional: redirect all routes to index.html (for client-side routing)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
