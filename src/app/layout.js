@@ -2,6 +2,7 @@ import { Geist, Geist_Mono, Poppins } from "next/font/google";
 import "./globals.css";
 import Navbar from "./component/Navbar";
 import Footer from "./component/Footer";
+import WhatsAppButton from "./component/WhatsAppButton";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -39,6 +40,7 @@ export default function RootLayout({ children }) {
       >
         <Navbar />
         <main className="min-h-screen">{children}</main>
+        <WhatsAppButton /> {/* ✅ Always visible on every page */}
         <Footer />
       </body>
     </html>
