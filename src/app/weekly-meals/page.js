@@ -195,10 +195,10 @@ export default function MealsPage() {
             <p className="text-sm text-gray-500">1 Week • 6 Meals</p>
 
             <div className="mt-4 mb-3">
-              <span className="text-gray-400 line-through text-sm">₹954</span>{" "}
-              <span className="text-orange-500 font-bold text-2xl">₹799</span>
+              <span className="text-gray-400 line-through text-sm">₹1499</span>{" "}
+              <span className="text-orange-500 font-bold text-2xl">₹1049</span>
             </div>
-            <p className="text-green-600 text-xs font-medium mb-4">Save ₹155</p>
+            <p className="text-green-600 text-xs font-medium mb-4">Save ₹450</p>
 
             <ul className="text-sm text-gray-600 mb-6 space-y-2 text-left">
               <li>✅ 6 Meals (Mon–Sat)</li>
@@ -231,10 +231,10 @@ export default function MealsPage() {
             <p className="text-sm text-gray-500">2 Weeks • 12 Meals</p>
 
             <div className="mt-4 mb-3">
-              <span className="text-gray-400 line-through text-sm">₹1908</span>{" "}
-              <span className="text-orange-500 font-bold text-2xl">₹1499</span>
+              <span className="text-gray-400 line-through text-sm">₹2499</span>{" "}
+              <span className="text-orange-500 font-bold text-2xl">₹1999</span>
             </div>
-            <p className="text-green-600 text-xs font-medium mb-4">Save ₹409</p>
+            <p className="text-green-600 text-xs font-medium mb-4">Save ₹500</p>
 
             <ul className="text-sm text-gray-700 mb-6 space-y-2 text-left">
               <li>✅ 12 Meals (Mon–Sat × 2 Weeks)</li>
@@ -270,11 +270,11 @@ export default function MealsPage() {
             <p className="text-sm text-gray-500">1 Month • 24 Meals</p>
 
             <div className="mt-4 mb-3">
-              <span className="text-gray-400 line-through text-sm">₹3816</span>{" "}
-              <span className="text-yellow-600 font-bold text-2xl">₹2799</span>
+              <span className="text-gray-400 line-through text-sm">₹4849</span>{" "}
+              <span className="text-yellow-600 font-bold text-2xl">₹3999</span>
             </div>
             <p className="text-green-600 text-xs font-medium mb-4">
-              Save ₹1017
+              Save ₹850
             </p>
 
             <ul className="text-sm text-gray-600 mb-6 space-y-2 text-left">
