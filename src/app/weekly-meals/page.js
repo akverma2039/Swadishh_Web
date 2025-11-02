@@ -18,42 +18,6 @@ export default function MealsPage() {
     window.open(`https://wa.me/919311877312?text=${encodeURIComponent(msg)}`);
   };
 
-  const subscriptionPlans = [
-    {
-      name: "Starter Plan",
-      duration: "1 Week",
-      oldPrice: 954,
-      newPrice: 799,
-      savings: "Save ₹155",
-      features: ["6 Meals (Mon–Sat)", "Home Delivery", "No Repetition Menu"],
-    },
-    {
-      name: "Standard Plan",
-      duration: "2 Weeks",
-      oldPrice: 1908,
-      newPrice: 1499,
-      savings: "Save ₹409",
-      features: [
-        "12 Meals",
-        "Free Sweet Dish (1x/week)",
-        "Flexible Delivery Timing",
-      ],
-    },
-    {
-      name: "Premium Plan",
-      duration: "1 Month",
-      oldPrice: 3816,
-      newPrice: 2799,
-      savings: "Save ₹1017",
-      features: [
-        "24 Meals",
-        "Priority Delivery",
-        "1 Free Sunday Special",
-        "Chef Support via WhatsApp",
-      ],
-    },
-  ];
-
   return (
     <div className="min-h-screen bg-white text-gray-800 px-4 sm:px-8 py-10">
       {/* Heading Section */}
@@ -160,35 +124,35 @@ export default function MealsPage() {
         </motion.div>
       </div>
 
-      {/* 🔸 Subscription Plans Section */}
+      {/* 🔸 Subscription Plans Section (Revamped) */}
       <motion.div
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.3 }}
-        className="max-w-5xl mx-auto mt-14 text-center"
+        className="max-w-6xl mx-auto mt-14 text-center"
       >
-        <h1 className="text-4xl font-bold text-orange-500 mb-3">
+        <h1 className="text-4xl font-bold text-orange-500 mb-3 tracking-wide">
           <u>Subscription Plans</u>
         </h1>
-        <br></br>
-        <h2 className="text-3xl font-bold text-orange-500 mb-3">
+        <br />
+        <h2 className="text-3xl font-bold text-orange-600 mb-3">
           {momsData[activeMom].name}
         </h2>
-        <p className="text-gray-600 mb-8 max-w-2xl mx-auto">
-          Taste the comfort of {momsData[activeMom].name}’s homemade meals every
-          day — choose a plan that fits your hunger, heart, and hustle.
+        <p className="text-gray-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+          Experience {momsData[activeMom].name}’s handmade meals, packed with
+          love and warmth. Pick the plan that fits your taste, routine, and
+          team!
         </p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
-          {/* Starter Plan */}
+        <div className="flex flex-col sm:grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+          {/* 🌱 Starter Plan */}
           <motion.div
             whileHover={{ scale: 1.05 }}
-            className="relative bg-white border border-orange-100 rounded-2xl shadow-md p-6 flex flex-col items-center text-center hover:shadow-xl hover:border-orange-300 transition-all duration-300"
+            className="relative bg-white/90 backdrop-blur-sm border border-orange-100 rounded-2xl shadow-md p-6 flex flex-col items-center text-center hover:shadow-lg hover:border-orange-300 transition-all duration-300"
           >
             <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-gray-100 text-gray-600 text-xs px-3 py-1 rounded-full font-medium shadow-sm">
               Best for Starters 🌱
             </div>
-
             <h3 className="text-lg font-semibold text-orange-600 mt-3">
               Starter Plan
             </h3>
@@ -216,15 +180,14 @@ export default function MealsPage() {
             </button>
           </motion.div>
 
-          {/* Standard Plan */}
+          {/* 💛 Standard Plan */}
           <motion.div
             whileHover={{ scale: 1.07 }}
-            className="relative bg-gradient-to-b from-orange-50 to-white border-2 border-orange-400 rounded-2xl shadow-lg p-7 flex flex-col items-center text-center hover:shadow-2xl transition-all duration-300"
+            className="relative bg-gradient-to-b from-orange-50 via-white to-orange-50 border border-orange-300 rounded-2xl shadow-md p-7 flex flex-col items-center text-center hover:shadow-lg transition-all duration-300"
           >
             <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-orange-500 text-white text-xs px-3 py-1 rounded-full font-semibold shadow-md">
               💛 Most Popular
             </div>
-
             <h3 className="text-lg font-semibold text-orange-600 mt-3">
               Standard Plan
             </h3>
@@ -240,9 +203,7 @@ export default function MealsPage() {
               <li>✅ 12 Meals (Mon–Sat × 2 Weeks)</li>
               <li>✅ Free Sweet Dish Every Friday</li>
               <li>✅ Pause / Resume Subscription Anytime</li>
-              <li>✅ Quick Support on WhatsApp</li>
-
-              
+              <li>✅ Quick WhatsApp Support</li>
             </ul>
 
             <button
@@ -255,15 +216,57 @@ export default function MealsPage() {
             </button>
           </motion.div>
 
-          {/* Premium Plan */}
+          {/* 💼 Office Plan - Hero Highlight */}
+          <motion.div
+            whileHover={{ scale: 1.08 }}
+            className="relative bg-gradient-to-br from-orange-400 via-orange-500 to-orange-600
+  text-white rounded-2xl p-8 flex flex-col items-center text-center
+  shadow-xl border border-orange-300 transition-all duration-300 hover:shadow-orange-400/50
+  sm:col-start-3"
+          >
+            <div className="absolute inset-0 rounded-2xl bg-orange-500 opacity-10 blur-2xl animate-pulse" />
+            <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-white text-orange-500 text-xs px-3 py-1 rounded-full font-semibold shadow-md z-10">
+              💼 Office Plan (Team Popular)
+            </div>
+
+            <h3 className="text-xl font-bold mt-3 z-10">Office Plan</h3>
+            <p className="text-orange-100 text-sm z-10">1 Week • Mon–Sat</p>
+
+            <div className="mt-4 mb-3 z-10">
+              <span className="text-orange-200 line-through text-sm">
+                ₹1049
+              </span>{" "}
+              <span className="text-white font-bold text-3xl">₹949</span>
+            </div>
+            <p className="text-green-100 text-xs font-medium mb-4 z-10">
+              Save More in Groups 🎉
+            </p>
+
+            <ul className="text-sm text-orange-50 mb-6 space-y-2 text-left z-10">
+              <li>✅ Group of 3–10 Colleagues</li>
+              <li>✅ One Shared Delivery Drop</li>
+              <li>✅ WhatsApp Group Support</li>
+              <li>✅ Free Friday Dessert</li>
+            </ul>
+
+            <button
+              onClick={() =>
+                handleSubscribe(momsData[activeMom].name, "Office Plan")
+              }
+              className="bg-white text-orange-600 px-6 py-2 rounded-full font-semibold text-sm hover:bg-orange-100 shadow-md transition-all duration-300 z-10"
+            >
+              Get Office Plan
+            </button>
+          </motion.div>
+
+          {/* ⭐ Premium Plan */}
           <motion.div
             whileHover={{ scale: 1.05 }}
-            className="relative bg-white border border-yellow-300 rounded-2xl shadow-md p-6 flex flex-col items-center text-center hover:shadow-xl hover:border-yellow-400 transition-all duration-300"
+            className="relative bg-white/95 border border-yellow-200 rounded-2xl shadow-md p-6 flex flex-col items-center text-center hover:shadow-lg hover:border-yellow-400 transition-all duration-300"
           >
             <div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-white text-xs px-3 py-1 rounded-full font-semibold shadow-md">
               ⭐ Premium Choice
             </div>
-
             <h3 className="text-lg font-semibold text-yellow-600 mt-3">
               Premium Plan
             </h3>
@@ -273,18 +276,14 @@ export default function MealsPage() {
               <span className="text-gray-400 line-through text-sm">₹4849</span>{" "}
               <span className="text-yellow-600 font-bold text-2xl">₹3999</span>
             </div>
-            <p className="text-green-600 text-xs font-medium mb-4">
-              Save ₹850
-            </p>
+            <p className="text-green-600 text-xs font-medium mb-4">Save ₹850</p>
 
             <ul className="text-sm text-gray-600 mb-6 space-y-2 text-left">
-
               <li>✅ 24 Meals (Mon–Sat | Full Month)</li>
-              <li>✅ Free 2 Sunday Special Meal on Demand🍛</li>
-              <li>✅ Quick Support on Call/WhatsApp</li>
+              <li>✅ Free 2 Sunday Special Meals 🍛</li>
               <li>✅ Preferred Delivery Slot</li>
-              <li>✅ Skip/Swap Dishes Anytime</li>
-              <li>✅ Cancel anytime subscription</li>
+              <li>✅ Skip / Swap Dishes Anytime</li>
+              <li>✅ Cancel Anytime Subscription</li>
             </ul>
 
             <button
