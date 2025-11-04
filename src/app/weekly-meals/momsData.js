@@ -30,8 +30,8 @@ export const momsData = [
         desc: "Dal tadka, aaloo gobhi, roti, rice & papad",
         image:
           "https://res.cloudinary.com/dms5iulca/image/upload/f_auto,q_auto/v1761914862/253c9088-2604-4382-a461-5c89d181ddca_gipz1w.png",
-        oldPrice: 169,
-        newPrice: 149,
+        oldPrice: 179,
+        newPrice: 159,
         rating: 4.1,
       },
       {
@@ -116,9 +116,9 @@ export const momsData = [
         desc: "Dal tadka, aaloo gobhi, roti, rice & papad",
         image:
           "https://res.cloudinary.com/dms5iulca/image/upload/f_auto,q_auto/v1761914862/253c9088-2604-4382-a461-5c89d181ddca_gipz1w.png",
-        oldPrice: 169,
-        newPrice: 149,
-        rating: 3.3,
+        oldPrice: 179,
+        newPrice: 159,
+        rating: 3.6,
       },
       {
         day: "Saturday",
