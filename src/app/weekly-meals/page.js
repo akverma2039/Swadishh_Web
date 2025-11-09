@@ -155,8 +155,9 @@ export default function WeeklyMealsPage() {
             </span>
           </h1>
           <p className="text-gray-600 max-w-2xl mx-auto mb-8 leading-relaxed">
-            Homemade meals, packed with mom’s love ❤️ — pick a plan that fits your
-            lifestyle and enjoy daily comfort food with savings that make you smile.
+            Homemade meals, packed with mom’s love ❤️ — pick a plan that fits
+            your lifestyle and enjoy daily comfort food with savings that make
+            you smile.
           </p>
         </motion.div>
 
@@ -167,9 +168,14 @@ export default function WeeklyMealsPage() {
           transition={{ duration: 0.5, delay: 0.2 }}
           className="bg-gradient-to-r from-orange-100 to-yellow-50 border border-orange-200 shadow-lg rounded-2xl py-3 mb-12 flex justify-center items-center gap-2"
         >
-          <span className="text-orange-600 text-lg">💡</span>
           <p className="text-orange-700 font-medium text-sm sm:text-base">
-            Subscribe & save up to <span className="font-bold">₹850</span> — better than ordering daily!
+            🍱 Try Before You Subscribe! Get{" "}
+            <span className="text-orange-600 text-lg">
+              {" "}
+              <b>1 Free Tasting Meal</b>
+            </span>{" "}
+            when you take any subscription plan. Experience the love and taste
+            of our home chefs ❤️
           </p>
         </motion.div>
 
@@ -187,11 +193,17 @@ export default function WeeklyMealsPage() {
               <p className="text-sm bg-orange-50 text-orange-600 px-3 py-1 rounded-full mb-3">
                 Best for Starters 🌱
               </p>
-              <h3 className="text-2xl font-semibold text-orange-600">Starter Plan</h3>
+              <h3 className="text-2xl font-semibold text-orange-600">
+                Starter Plan
+              </h3>
               <p className="text-sm text-gray-500 mb-3">1 Week • 6 Meals</p>
               <div className="mb-2">
-                <span className="text-gray-400 line-through text-sm">₹1499</span>{" "}
-                <span className="text-orange-500 font-bold text-3xl">₹1049</span>
+                <span className="text-gray-400 line-through text-sm">
+                  ₹1499
+                </span>{" "}
+                <span className="text-orange-500 font-bold text-3xl">
+                  ₹1049
+                </span>
               </div>
               <p className="text-green-600 text-xs mb-5">Save ₹450</p>
               <ul className="text-sm text-gray-600 mb-8 space-y-2 text-left">
@@ -216,11 +228,17 @@ export default function WeeklyMealsPage() {
               💛 Most Popular
             </div>
             <div className="p-8 flex flex-col items-center">
-              <h3 className="text-2xl font-semibold text-orange-600 mt-2">Standard Plan</h3>
+              <h3 className="text-2xl font-semibold text-orange-600 mt-2">
+                Standard Plan
+              </h3>
               <p className="text-sm text-gray-500 mb-3">2 Weeks • 12 Meals</p>
               <div className="mb-2">
-                <span className="text-gray-400 line-through text-sm">₹2499</span>{" "}
-                <span className="text-orange-500 font-bold text-3xl">₹1999</span>
+                <span className="text-gray-400 line-through text-sm">
+                  ₹2499
+                </span>{" "}
+                <span className="text-orange-500 font-bold text-3xl">
+                  ₹1999
+                </span>
               </div>
               <p className="text-green-600 text-xs mb-5">Save ₹500</p>
               <ul className="text-sm text-gray-700 mb-8 space-y-2 text-left">
@@ -247,12 +265,18 @@ export default function WeeklyMealsPage() {
             </div>
             <div className="p-8 flex flex-col items-center">
               <h3 className="text-2xl font-bold mt-2">Office Plan</h3>
-              <p className="text-orange-100 text-sm mb-3">1 Week • Team Meals</p>
+              <p className="text-orange-100 text-sm mb-3">
+                1 Week • Team Meals
+              </p>
               <div className="mb-2">
-                <span className="text-orange-200 line-through text-sm">₹1049</span>{" "}
+                <span className="text-orange-200 line-through text-sm">
+                  ₹1049
+                </span>{" "}
                 <span className="text-white font-bold text-3xl">₹949</span>
               </div>
-              <p className="text-green-100 text-xs mb-5">Save More in Groups 🎉</p>
+              <p className="text-green-100 text-xs mb-5">
+                Save More in Groups 🎉
+              </p>
               <ul className="text-sm text-orange-50 mb-8 space-y-2 text-left">
                 <li>✅ Group of 3–10 People</li>
                 <li>✅ One Shared Delivery</li>
@@ -281,8 +305,12 @@ export default function WeeklyMealsPage() {
               </h3>
               <p className="text-sm text-gray-500 mb-3">1 Month • 24 Meals</p>
               <div className="mb-2">
-                <span className="text-gray-400 line-through text-sm">₹4849</span>{" "}
-                <span className="text-yellow-600 font-bold text-3xl">₹3999</span>
+                <span className="text-gray-400 line-through text-sm">
+                  ₹4849
+                </span>{" "}
+                <span className="text-yellow-600 font-bold text-3xl">
+                  ₹3999
+                </span>
               </div>
               <p className="text-green-600 text-xs mb-5">Save ₹850</p>
               <ul className="text-sm text-gray-600 mb-8 space-y-2 text-left">
@@ -306,7 +334,9 @@ export default function WeeklyMealsPage() {
 
         {/* Footer Note */}
         <p className="text-xs sm:text-sm text-gray-500 mt-12 max-w-md mx-auto leading-relaxed">
-          💛 Every subscription includes free delivery, hygienic packaging, and that unbeatable taste of mom-cooked food, fresh daily from Gurgaon kitchens.
+          💛 Every subscription includes free delivery, hygienic packaging, and
+          that unbeatable taste of mom-cooked food, fresh daily from Gurgaon
+          kitchens.
         </p>
       </div>
 
@@ -318,8 +348,8 @@ export default function WeeklyMealsPage() {
               🚫 Order Time Closed
             </h3>
             <p className="text-gray-700 mb-6">
-              Sorry! Our order window is open from <b>7 AM – 11 AM</b> every day.
-              Please try again tomorrow morning 🌅
+              Sorry! Our order window is open from <b>7 AM – 11 AM</b> every
+              day. Please try again tomorrow morning 🌅
             </p>
             <button
               onClick={closePopup}
